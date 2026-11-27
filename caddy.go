@@ -963,7 +963,8 @@ var CustomVersion string
 //	-ldflags '-X github.com/caddyserver/caddy/v2.CustomBinaryName=my_custom_caddy'
 //
 // for example.
-var CustomBinaryName string
+// FlyInk modification: downstream CLI identity.
+var CustomBinaryName = "flyinkserver"
 
 // CustomLongDescription is an optional string that overrides the
 // long description of the root Cobra command. This is useful for
@@ -978,7 +979,8 @@ var CustomBinaryName string
 //	}
 //
 // for example.
-var CustomLongDescription string
+// FlyInk modification: downstream product description.
+var CustomLongDescription = "FlyInk Server: an HTTPS and reverse proxy server based on Caddy. Use flyinkserver run --config Caddyfile to start a configured server."
 
 // Version returns the Caddy version in a simple/short form, and
 // a full version string. The short form will not have spaces and
